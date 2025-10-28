@@ -18,8 +18,8 @@ int main(int argc, char **argv)
         printf("VA Size[%d] Bits\n", va_bits);
         printf("Page Size is [%dKB][%dbits]\n", page_size_kb, offset_bits);
         printf("The address [%u] = [%Xh] contains:\n", virtual_address, virtual_address);
-        printf("\tpage number = [%u] = [%Xh]\n", page_number, page_number);
-        printf("\toffset = [%u] = [%Xh]\n", offset, offset);
+        printf("page number = [%u] = [%Xh]\n", page_number, page_number);
+        printf("offset = [%u] = [%Xh]\n", offset, offset);
     }
     else {
         printf("Usage: ./program <virtual address (decimal)>\n");
